@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/vscode/devcontainers/universal:latest
+FROM mcr.microsoft.com/devcontainers/dotnet:1-9.0
 
 # Copy custom first notice message.
 COPY first-run-notice.txt /tmp/staging/
