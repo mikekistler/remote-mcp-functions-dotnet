@@ -4,7 +4,7 @@
 
   // Features to add to the dev container. More info: https://containers.dev/features.
   "features": {
-    "ghcr.io/jlaundry/devcontainer-features/azure-functions-core-tools:1": {},
+		"ghcr.io/devcontainers/features/node:1": {},
     "azure-cli": "latest"
   },
 
@@ -29,6 +29,8 @@
   //			"protocol": "https"
   //		}
   // }
+
+  ,"onCreateCommand": "npm install -g azure-functions-core-tools@4 --unsafe-perm true"
 
   // Use 'postCreateCommand' to run commands after the container is created.
   // PROMPT_DIRTRIM will show only the last 1 directory in the path.
